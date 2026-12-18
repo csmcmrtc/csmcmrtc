@@ -1,0 +1,17 @@
+opencv-python
+# caption-generator
+text-to-speech
+ultralytics
+gtts
+pygame
+transformers
+torch
+Pillow
+streamlit
+langchain-core
+langchain-google-genai
+langchain-huggingface
+langchain
+python-dotenv
+pyttsx3
+

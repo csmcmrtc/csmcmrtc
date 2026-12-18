@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+transformers
+torch
+gtts
+langchain-core
+langchain-google-genai
+python-dotenv
+elevenlabs

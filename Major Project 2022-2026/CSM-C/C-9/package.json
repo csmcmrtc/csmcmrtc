@@ -1,0 +1,23 @@
+{
+  "name": "medichain",
+  "version": "1.0.0",
+  "description": "Local Ethereum dApp prototype for medical-record access, insurance workflows, and provider payments.",
+  "scripts": {
+    "client:install": "npm install --prefix client",
+    "client:start": "npm start --prefix client",
+    "truffle:compile": "npm run compile --prefix truffle",
+    "truffle:install": "npm install --prefix truffle",
+    "truffle:migrate": "npm run migrate --prefix truffle",
+    "truffle:test": "npm run test --prefix truffle"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karthikeyatether/medichain.git"
+  },
+  "author": "Karan Agrawal",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/karthikeyatether/medichain/issues"
+  },
+  "homepage": "https://github.com/karthikeyatether/medichain#readme"
+}

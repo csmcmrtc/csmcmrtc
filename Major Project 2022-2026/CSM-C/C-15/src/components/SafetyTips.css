@@ -1,0 +1,48 @@
+.safety-tips {
+  margin: 30px 0;
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.safety-tips h2 {
+  margin-bottom: 20px;
+  color: #000000;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.safety-tips ul {
+  list-style-type: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.safety-tips li {
+  padding: 15px 20px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tip-do {
+  background-color: #f8f8f8;
+  color: #000000;
+  border-left: 4px solid #000000;
+}
+
+.tip-dont {
+  background-color: #f0f0f0;
+  color: #000000;
+  border-left: 4px solid #333333;
+}
+
+.tip-do:hover, .tip-dont:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
